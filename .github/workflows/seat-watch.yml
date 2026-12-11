@@ -15,7 +15,7 @@ concurrency:
 jobs:
   check:
     if: github.event_name != 'schedule' || github.event.schedule == '17 * * * *'
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 6
     steps:
       - uses: actions/checkout@v4
