@@ -32,7 +32,7 @@ async def inspect(page, seconds=15):
                 continue
             a, c = map(int, matches[0].groups())
             if 0 <= a <= c and c > 0:
-                return {"status":"verified","checked_at_utc":NOW,"term":"Spring 2027","class_number":10918,"instructor":"Mohsen Hosseini","available":a,"capacity":c,"open_status":"open" if a else "full","observed_text":matches[0].group(0),"source_url":page.url}
+                return {"status":"verified","checked_at_utc":datetime.now(timezone.utc).isoformat(),"term":"Spring 2027","class_number":10918,"instructor":"Mohsen Hosseini","available":a,"capacity":c,"open_status":"open" if a else "full","observed_text":matches[0].group(0),"source_url":page.url}
         await asyncio.sleep(1)
     return None
 
@@ -127,7 +127,7 @@ def main():
             result["change"] = result["available"] - prior["available"]
     except Exception as exc:
         prior = previous if previous.get("status") == "verified" else previous.get("last_verified")
-        result = {"status":"unverified","checked_at_utc":NOW,"class_number":10918,"error":str(exc)[:400]}
+        result = {"status":"unverified","checked_at_utc":datetime.now(timezone.utc).isoformat(),"class_number":10918,"error":str(exc)[:400]}
         if prior:
             result["last_verified"] = prior
     OUT.write_text(json.dumps(result, indent=2) + "\n")
