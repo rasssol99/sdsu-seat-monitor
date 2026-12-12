@@ -6,7 +6,7 @@ on:
       - monitor.py
       - .github/workflows/seat-watch.yml
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,27,47 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -14,9 +14,8 @@ concurrency:
   cancel-in-progress: false
 jobs:
   check:
-    if: github.event_name != 'schedule' || github.event.schedule == '17 * * * *'
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - name: Check end date
