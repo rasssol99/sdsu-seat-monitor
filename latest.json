@@ -1,13 +1,13 @@
 {
   "status": "verified",
-  "checked_at_utc": "2026-12-16T14:56:09.079349+00:00",
+  "checked_at_utc": "2026-12-16T22:37:04.285510+00:00",
   "term": "Spring 2027",
   "class_number": 10918,
   "instructor": "Mohsen Hosseini",
-  "available": 10,
+  "available": 9,
   "capacity": 40,
   "open_status": "open",
-  "observed_text": "Open Seats 10 of 40",
+  "observed_text": "Open Seats 9 of 40",
   "source_url": "https://cmsweb.cms.sdsu.edu/psc/CSDPRD_1/EMPLOYEE/SA/c/SSR_STUDENT_FL.SSR_MD_SP_FL.GBL?Action=U&MD=Y&GMenu=SSR_STUDENT_FL&GComp=SSR_START_PAGE_FL&GPage=SSR_START_PAGE_FL&scname=CS_SSR_MANAGE_CLASSES_NAV&Page=SSR_CS_WRAP_FL&Action=U&CRSE_ID=042401&CRSE_OFFER_NBR=1&STRM=2273&INSTITUTION=SDCMP&ACAD_CAREER=UGRD&CLASS_NBR=10918&SEC=01&pts_Portal=EMPLOYEE&pts_PortalHostNode=SA&pts_Market=GBL",
   "change": -1
 }
